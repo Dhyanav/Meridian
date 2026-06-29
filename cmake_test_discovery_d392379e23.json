@@ -1,0 +1,551 @@
+{
+  "tests": 85,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "BFSTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "VisitsAllVertices",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 89
+        },
+        {
+          "name": "SourceVisitedFirst",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 99
+        },
+        {
+          "name": "CorrectHopDistances",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 106
+        },
+        {
+          "name": "RecordsEdgeRelaxations",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 118
+        },
+        {
+          "name": "RecordsNonZeroRuntime",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 125
+        }
+      ]
+    },
+    {
+      "name": "DFSTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "VisitsAllVertices",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 134
+        },
+        {
+          "name": "SourceVisitedFirst",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 143
+        },
+        {
+          "name": "AllVerticesAppearExactlyOnce",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 150
+        }
+      ]
+    },
+    {
+      "name": "DijkstraTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "CorrectShortestPaths",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 162
+        },
+        {
+          "name": "PredecessorAllowsPathReconstruction",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 177
+        },
+        {
+          "name": "RejectsNegativeWeights",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 189
+        }
+      ]
+    },
+    {
+      "name": "BellmanFordTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "MatchesDijkstraOnPositiveWeights",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 203
+        },
+        {
+          "name": "DetectsNegativeCycle",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 221
+        },
+        {
+          "name": "HandlesNegativeWeightsCorrectly",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 234
+        }
+      ]
+    },
+    {
+      "name": "PrimTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "MSTHasNMinusOneEdges",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 253
+        },
+        {
+          "name": "MSTWeightPopulated",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 262
+        }
+      ]
+    },
+    {
+      "name": "KruskalTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "MSTHasNMinusOneEdges",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 271
+        },
+        {
+          "name": "MSTWeightMatchesPrim",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 280
+        }
+      ]
+    },
+    {
+      "name": "TarjanBridgesTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "AllEdgesAreBridgesInPath",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 293
+        },
+        {
+          "name": "NoBridgesInSimpleCycle",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 303
+        },
+        {
+          "name": "MixedGraph",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 312
+        }
+      ]
+    },
+    {
+      "name": "DFSTopoSortTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ValidOrderOnDAG",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 329
+        },
+        {
+          "name": "DetectsCycle",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 349
+        }
+      ]
+    },
+    {
+      "name": "KahnTopoSortTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "ValidOrderOnDAG",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 360
+        },
+        {
+          "name": "DetectsCycle",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 379
+        },
+        {
+          "name": "ResultMatchesDFSTopoSortValidity",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_algorithms.cpp",
+          "line": 388
+        }
+      ]
+    },
+    {
+      "name": "RandomGraphTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "CorrectVertexCount",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 24
+        },
+        {
+          "name": "DeterministicWithSameSeed",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 34
+        },
+        {
+          "name": "ZeroProbabilityNoEdges",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 44
+        },
+        {
+          "name": "FullProbabilityUndirectedAllEdges",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 54
+        },
+        {
+          "name": "FullProbabilityDirectedAllArcs",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 66
+        },
+        {
+          "name": "NoSelfLoops",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 78
+        }
+      ]
+    },
+    {
+      "name": "RandomTreeTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "ExactlyNMinusOneEdges",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 96
+        },
+        {
+          "name": "IsConnected",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 109
+        },
+        {
+          "name": "SingleVertex",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 118
+        },
+        {
+          "name": "TwoVertices",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 128
+        }
+      ]
+    },
+    {
+      "name": "RandomDAGTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "IsAlwaysDirected",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 140
+        },
+        {
+          "name": "NoSelfLoops",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 151
+        },
+        {
+          "name": "EdgesOnlyForwardInIndex",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 166
+        }
+      ]
+    },
+    {
+      "name": "GridGraphTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "CorrectVertexCount",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 183
+        },
+        {
+          "name": "CorrectEdgeCountUndirected",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 193
+        },
+        {
+          "name": "IsConnected",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 205
+        },
+        {
+          "name": "InvalidDimensionsThrows",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 216
+        }
+      ]
+    },
+    {
+      "name": "CompleteGraphTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "UndirectedEdgeCount",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 227
+        },
+        {
+          "name": "DirectedEdgeCount",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 238
+        },
+        {
+          "name": "EachVertexHasCorrectDegree",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 249
+        },
+        {
+          "name": "WeightsInRange",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_generators.cpp",
+          "line": 265
+        }
+      ]
+    },
+    {
+      "name": "GraphTest",
+      "tests": 16,
+      "testsuite": [
+        {
+          "name": "DefaultConstruction",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 12
+        },
+        {
+          "name": "ZeroVertices",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 20
+        },
+        {
+          "name": "NegativeVerticesThrows",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 27
+        },
+        {
+          "name": "UndirectedAddEdgeBothDirections",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 33
+        },
+        {
+          "name": "UndirectedEdgeCountCorrect",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 49
+        },
+        {
+          "name": "DirectedAddEdgeOneDirection",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 59
+        },
+        {
+          "name": "WeightedEdgeStoresWeight",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 72
+        },
+        {
+          "name": "UnweightedEdgeIgnoresSuppliedWeight",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 82
+        },
+        {
+          "name": "NegativeWeightFlagInitiallyFalse",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 90
+        },
+        {
+          "name": "NegativeWeightFlagSetOnNegativeEdge",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 95
+        },
+        {
+          "name": "EdgesUndirectedReturnedOnce",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 105
+        },
+        {
+          "name": "EdgesDirectedReturnAllArcs",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 120
+        },
+        {
+          "name": "AddEdgeInvalidFromThrows",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 131
+        },
+        {
+          "name": "AddEdgeInvalidToThrows",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 136
+        },
+        {
+          "name": "NeighborsInvalidVertexThrows",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 141
+        },
+        {
+          "name": "INFIsPositiveInfinity",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_graph.cpp",
+          "line": 148
+        }
+      ]
+    },
+    {
+      "name": "UnionFindTest",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "InitiallyAllDisjoint",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 17
+        },
+        {
+          "name": "UniteDecrementsComponents",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 29
+        },
+        {
+          "name": "UniteReturnsFalseWhenAlreadyConnected",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 36
+        },
+        {
+          "name": "FullMerge",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 44
+        },
+        {
+          "name": "SetSizeCorrect",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 51
+        },
+        {
+          "name": "OutOfRangeThrows",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 64
+        },
+        {
+          "name": "PathCompressionPreservesCorrectness",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 70
+        }
+      ]
+    },
+    {
+      "name": "TimerTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "ElapsedMsPositiveAfterSleep",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 83
+        },
+        {
+          "name": "ElapsedSecondsConsistentWithMs",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 94
+        },
+        {
+          "name": "MeasureHelperReturnsPositiveTime",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 103
+        },
+        {
+          "name": "LiveReadingWhileRunning",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 111
+        }
+      ]
+    },
+    {
+      "name": "MetricsTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "DefaultConstructedZero",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 122
+        },
+        {
+          "name": "ResetRestoresZeroCounters",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 132
+        },
+        {
+          "name": "CSVHeaderAndRowSameFieldCount",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 150
+        },
+        {
+          "name": "CSVRowContainsAlgorithmName",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 162
+        }
+      ]
+    },
+    {
+      "name": "AlgorithmFactoryTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "AllNineAlgorithmsRegistered",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 171
+        },
+        {
+          "name": "CreateReturnsNonNull",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 183
+        },
+        {
+          "name": "CreateUnknownThrows",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 189
+        },
+        {
+          "name": "CreateReturnsFreshInstanceEachTime",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 194
+        }
+      ]
+    },
+    {
+      "name": "GeneratorFactoryTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "AllFiveGeneratorsRegistered",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 202
+        },
+        {
+          "name": "CreateReturnsNonNull",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 213
+        },
+        {
+          "name": "CreateUnknownThrows",
+          "file": "\/Users\/dhyanavketulsiddhapuria\/Downloads\/Meridian\/tests\/test_utilities.cpp",
+          "line": 219
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "generator": "RandomGraph",
+  "graph": {
+    "num_vertices": 500,
+    "probability": 0.05,
+    "directed": false,
+    "weighted": true,
+    "min_weight": 1.0,
+    "max_weight": 20.0,
+    "seed": 42
+  },
+  "algorithms": [
+    "BFS",
+    "DFS",
+    "Dijkstra",
+    "BellmanFord",
+    "Prim",
+    "Kruskal",
+    "TarjanBridges"
+  ],
+  "iterations": 5,
+  "source_vertex": 0,
+  "verbose": true,
+  "output": {
+    "dir": "results",
+    "csv": "benchmark_results.csv",
+    "json": "benchmark_summary.json"
+  }
+}

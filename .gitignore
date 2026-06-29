@@ -1,0 +1,35 @@
+# ── CMake build directory ─────────────────────────────────────────────────
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+_deps/
+
+# ── Compiled binaries ─────────────────────────────────────────────────────
+meridian
+meridian_tests
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# ── Runtime outputs (generated; not committed) ────────────────────────────
+results/
+plots/
+
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ── Editor / OS artefacts ─────────────────────────────────────────────────
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

@@ -1,0 +1,26 @@
+{
+  "generator": "RandomDAG",
+  "graph": {
+    "num_vertices": 2000,
+    "probability": 0.008,
+    "directed": true,
+    "weighted": true,
+    "min_weight": 1.0,
+    "max_weight": 50.0,
+    "seed": 100
+  },
+  "algorithms": [
+    "DFSTopoSort",
+    "KahnTopoSort",
+    "Dijkstra",
+    "BellmanFord"
+  ],
+  "iterations": 5,
+  "source_vertex": 0,
+  "verbose": true,
+  "output": {
+    "dir": "results",
+    "csv": "dag_benchmark.csv",
+    "json": "dag_summary.json"
+  }
+}
